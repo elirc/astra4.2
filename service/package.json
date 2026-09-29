@@ -1,0 +1,13 @@
+{
+  "name": "interlude-service",
+  "private": true,
+  "type": "module",
+  "description": "Starter for 05-PRACTICE items 4-5: reminders behind HTTP + SQLite with per-row versions. Zero dependencies (node:http, node:sqlite).",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
